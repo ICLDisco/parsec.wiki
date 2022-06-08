@@ -29,7 +29,6 @@ Using DPLASMA as test application on PaRSEC, the cmake/build command can look li
 #!shell
 
 cmake ../ -DDPLASMA_PRECISIONS=d -DCMAKE_INSTALL_PREFIX=./install -DPARSEC_PROF_TRACE=ON make -j 4 install
-
 ```
 
 ## Generating Traces ##
