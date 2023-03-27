@@ -43,6 +43,7 @@ The PaRSEC / DPLASMA community has put together tutorials to explain how to use 
 * [[Memory error detectors|Memory errors detectors]]
 * [[high level|A high level description of the PaRSEC runtime]]
 * [[Collective Design (WIP)|Memo on proposal for Collective Design]]
+* [[tips experiences graduates|Tips/Experiences learning JDF from a graduate student]]
 
  ----
 
