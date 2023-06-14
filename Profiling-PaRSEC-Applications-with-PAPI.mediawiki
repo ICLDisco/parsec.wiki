@@ -10,11 +10,11 @@ In order to use this feature you must install PAPI, which can be found [[http://
  ** Note: The brackets are not included in the actual input.  A sample path would look like: /opt/lib/libpapi.a or /opt/lib/libpapi.so depending on whether you want to link papi statically or dynamically.
 
 Once all of these things have been set, you must specify which PAPI events you would like to monitor and under what scheme you would like them to be monitored.  To do this, go to your home directory and create a .parsec directory like so:
-{{{
+```
 #!bash
 cd ~
 mkdir .parsec
-}}}
+```
 Now, we need to navigate to the .parsec directory and create an MCA parameters config file called 'mca-params.conf' in which we will be putting our specifications.  So, use your favorite editor (mine's emacs) to create and edit this file:
 {{{
 #!bash
