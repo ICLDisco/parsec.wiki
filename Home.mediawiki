@@ -28,6 +28,7 @@ We use DPLASMA as a demonstrator on how to compile PaRSEC and use it to compile 
 
 * [[Git Best Practices|Git Best Practices]]
 * [[Git tips to contribute to the project|Git basics to generate and review a pull request]]
+* [[PaRSEC Coverity results]]
 
 == Tutorials about PaRSEC / DPLASMA ==
 The PaRSEC / DPLASMA community has put together tutorials to explain how to use PaRSEC in a distributed heterogeneous setting, how to implement your own Domain Specific Language on top of PaRSEC, and how to improve the efficiency of your algorithms by using a dataflow-like task-based programming environment. These tutorials are targetted toward the user community, but potential developers of PaRSEC might find some interesting information as well. 
